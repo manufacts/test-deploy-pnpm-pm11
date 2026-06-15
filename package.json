@@ -1,0 +1,4 @@
+{ "name": "test-deploy-pnpm-pm11", "private": true, "version": "1.0.0",
+  "packageManager": "pnpm@11.5.3",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "esbuild": "^0.24.0" } }
